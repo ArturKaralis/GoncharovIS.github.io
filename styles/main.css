@@ -123,12 +123,13 @@ p {
 .brand-mark {
   display: grid;
   place-items: center;
-  width: 36px;
+  width: 40px;
   height: 36px;
-  border-radius: 10px;
-  background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+  clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%);
+  background: linear-gradient(135deg, var(--color-navy), var(--color-orange));
   color: var(--color-on-primary);
   font-size: var(--text-xs);
+  font-weight: 800;
   letter-spacing: 0.04em;
 }
 
@@ -220,12 +221,12 @@ p {
 .hero::after {
   content: "";
   position: absolute;
-  right: -120px;
-  top: -80px;
-  width: 380px;
-  height: 380px;
-  border-radius: 50%;
-  background: radial-gradient(circle, rgba(31, 111, 235, 0.16), transparent 65%);
+  right: -80px;
+  top: -60px;
+  width: 340px;
+  height: 294px;
+  clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%);
+  background: linear-gradient(135deg, rgba(242, 140, 40, 0.22), rgba(168, 217, 46, 0.22));
   pointer-events: none;
 }
 
@@ -271,8 +272,8 @@ p {
   margin: 0 0 var(--space-4);
   padding: 5px 12px;
   border-radius: 999px;
-  background: var(--color-teal-soft);
-  color: var(--color-teal-strong);
+  background: var(--color-lime-soft);
+  color: var(--color-lime-strong);
   font-size: var(--text-xs);
   font-weight: 700;
   letter-spacing: 0.02em;
@@ -282,8 +283,8 @@ p {
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: var(--color-teal);
-  box-shadow: 0 0 0 3px rgba(15, 143, 138, 0.2);
+  background: var(--color-lime-strong);
+  box-shadow: 0 0 0 3px rgba(168, 217, 46, 0.35);
 }
 
 .hero-actions {
@@ -367,6 +368,118 @@ p {
   margin-bottom: var(--space-6);
 }
 
+/* Направления: шестиугольники */
+.hexmap {
+  padding-top: var(--space-7);
+}
+
+.hex-cluster {
+  --hex-w: clamp(104px, 23vw, 172px);
+  --hex-h: calc(var(--hex-w) * 0.87);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  margin-top: var(--space-6);
+  padding: var(--space-5) 0;
+}
+
+.hex-col {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(4px, 1vw, 8px);
+  padding-top: calc(var(--hex-h) / 2 + 3px);
+  filter: drop-shadow(0 8px 14px rgba(7, 28, 51, 0.14));
+}
+
+.hex-col + .hex-col {
+  margin-left: calc(var(--hex-w) * -0.2);
+}
+
+.hex-col-mid {
+  padding-top: 0;
+}
+
+.hex {
+  display: grid;
+  place-items: center;
+  width: var(--hex-w);
+  height: var(--hex-h);
+  clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%);
+  background: var(--color-surface);
+  text-decoration: none;
+  color: var(--color-navy-strong);
+  transition: transform 0.15s ease;
+}
+
+.hex:hover,
+.hex:focus-visible {
+  transform: scale(1.05);
+  color: var(--color-navy-strong);
+}
+
+.hex-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  width: calc(100% - 12px);
+  height: calc(100% - 10px);
+  clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%);
+  padding: 0 12%;
+  text-align: center;
+  background: var(--hex-bg, var(--color-navy));
+  color: var(--hex-fg, #ffffff);
+  font-weight: 600;
+  font-size: clamp(0.64rem, 1.7vw, var(--text-sm));
+  line-height: 1.2;
+}
+
+.hex-num {
+  font-size: clamp(1.1rem, 3vw, var(--text-xl));
+  font-weight: 800;
+  line-height: 1;
+}
+
+.hex-navy .hex-inner {
+  --hex-bg: var(--color-navy);
+  --hex-fg: #ffffff;
+}
+
+.hex-navy .hex-num {
+  color: var(--color-lime);
+}
+
+.hex-lime .hex-inner {
+  --hex-bg: var(--color-lime);
+  --hex-fg: var(--color-navy-strong);
+}
+
+.hex-orange .hex-inner {
+  --hex-bg: var(--color-orange);
+  --hex-fg: var(--color-navy-strong);
+}
+
+.hex-core .hex-inner {
+  --hex-bg: var(--color-navy-strong);
+  --hex-fg: #ffffff;
+  gap: 0;
+}
+
+.hex-core-title {
+  font-size: clamp(1.5rem, 4.5vw, var(--text-2xl));
+  font-weight: 800;
+  color: var(--color-lime);
+  line-height: 1.05;
+}
+
+.hex-core-sub {
+  font-size: clamp(0.68rem, 1.6vw, var(--text-xs));
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #cfe0ff;
+}
+
 /* Обо мне */
 .about-grid {
   display: grid;
@@ -414,8 +527,8 @@ p {
   width: 16px;
   height: 16px;
   border-radius: 50%;
-  background: var(--color-teal-soft);
-  border: 2px solid var(--color-teal);
+  background: var(--color-lime-soft);
+  border: 2px solid var(--color-lime-strong);
 }
 
 /* Опыт */
@@ -532,7 +645,7 @@ p {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  color: var(--color-teal) !important;
+  color: var(--color-lime-strong) !important;
   flex-grow: 0 !important;
 }
 

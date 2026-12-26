@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Имя Фамилия — личная презентация</title>
+  <meta name="description" content="Личная страница-презентация: опыт, компетенции, сертификаты и контакты.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Имя Фамилия — личная презентация">
+  <meta property="og:description" content="Опыт, компетенции, сертификаты и контакты.">
+  <meta property="og:image" content="assets/images/photo.svg">
+  <link rel="stylesheet" href="styles/tokens.css">
+  <link rel="stylesheet" href="styles/main.css">
+  <script src="scripts/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-ru="Перейти к содержимому" data-en="Skip to content">Перейти к содержимому</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">ИФ</span>
+        <span class="brand-name" data-ru="Имя Фамилия" data-en="Name Surname">Имя Фамилия</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span data-ru="Меню" data-en="Menu">Меню</span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+        <ul>
+          <li><a href="#about" data-ru="Обо мне" data-en="About">Обо мне</a></li>
+          <li><a href="#experience" data-ru="Опыт" data-en="Experience">Опыт</a></li>
+          <li><a href="#expertise" data-ru="Компетенции" data-en="Expertise">Компетенции</a></li>
+          <li><a href="#certificates" data-ru="Сертификаты" data-en="Certificates">Сертификаты</a></li>
+          <li><a href="#contacts" data-ru="Контакты" data-en="Contacts">Контакты</a></li>
+        </ul>
+        <div class="lang-switch" role="group" aria-label="Язык сайта / Site language">
+          <button type="button" data-lang-btn="ru" aria-pressed="true">RU</button>
+          <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="container hero-inner">
+        <p class="eyebrow" data-ru="Личная презентация" data-en="Personal profile">Личная презентация</p>
+        <h1 data-ru="Имя Фамилия" data-en="Name Surname">Имя Фамилия</h1>
+        <p class="hero-role" data-ru="Профессионал в области информационных технологий и бизнеса" data-en="Professional in information technology and business">Профессионал в области информационных технологий и бизнеса</p>
+        <p class="hero-lead" data-ru="Коротко о вас: чем занимаетесь, какой опыт и чем можете быть полезны. Два–три предложения." data-en="Short intro: what you do, your experience and how you can help. Two or three sentences.">Коротко о вас: чем занимаетесь, какой опыт и чем можете быть полезны. Два–три предложения.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contacts" data-ru="Связаться" data-en="Get in touch">Связаться</a>
+          <a class="btn btn-ghost" href="assets/cv.pdf" data-ru="Скачать резюме" data-en="Download CV">Скачать резюме</a>
+        </div>
+        <dl class="hero-stats">
+          <div>
+            <dt data-ru="Лет опыта" data-en="Years of experience">Лет опыта</dt>
+            <dd>[10]+</dd>
+          </div>
+          <div>
+            <dt data-ru="Отраслей" data-en="Industries">Отраслей</dt>
+            <dd>[3]+</dd>
+          </div>
+          <div>
+            <dt data-ru="Сертификатов" data-en="Certificates">Сертификатов</dt>
+            <dd>[5]+</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <p class="section-kicker" data-ru="Обо мне" data-en="About">Обо мне</p>
+        <h2 id="about-title" data-ru="Профессиональный профиль" data-en="Professional profile">Профессиональный профиль</h2>
+        <div class="about-grid">
+          <figure class="portrait">
+            <img src="assets/images/photo.svg" alt="Фото: Имя Фамилия" width="320" height="320">
+            <figcaption data-ru="Замените файл assets/images/photo.svg на своё фото (например, photo.webp)" data-en="Replace assets/images/photo.svg with your photo (for example, photo.webp)">Замените файл assets/images/photo.svg на своё фото (например, photo.webp)</figcaption>
+          </figure>
+          <div class="about-text">
+            <p data-ru="Здесь расскажите о себе как о специалисте: ключевая специализация, сильные стороны, подход к работе. Один-два абзаца." data-en="Describe yourself as a professional: core expertise, strengths and approach to work. One or two paragraphs.">Здесь расскажите о себе как о специалисте: ключевая специализация, сильные стороны, подход к работе. Один-два абзаца.</p>
+            <p data-ru="Опишите опыт в разных отраслях: где работали, какие задачи решали, что объединяет эти направления." data-en="Describe experience across industries: where you worked, which problems you solved and what connects these areas.">Опишите опыт в разных отраслях: где работали, какие задачи решали, что объединяет эти направления.</p>
+            <ul class="check-list">
+              <li data-ru="Сильная сторона 1: коротко и с примером" data-en="Strength 1: short and with an example">Сильная сторона 1: коротко и с примером</li>
+              <li data-ru="Сильная сторона 2: коротко и с примером" data-en="Strength 2: short and with an example">Сильная сторона 2: коротко и с примером</li>
+              <li data-ru="Сильная сторона 3: коротко и с примером" data-en="Strength 3: short and with an example">Сильная сторона 3: коротко и с примером</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <p class="section-kicker" data-ru="Опыт" data-en="Experience">Опыт</p>
+        <h2 id="experience-title" data-ru="Актуальный релевантный опыт" data-en="Relevant experience">Актуальный релевантный опыт</h2>
+        <ol class="timeline">
+          <li class="timeline-item">
+            <p class="timeline-period">[2022] — <span data-ru="наст. время" data-en="present">наст. время</span></p>
+            <div class="timeline-body">
+              <h3 data-ru="Должность — Компания / направление" data-en="Role — Company / industry">Должность — Компания / направление</h3>
+              <p data-ru="Коротко о зоне ответственности и результате. Одна-две строки." data-en="Short note on responsibility and outcome. One or two lines.">Коротко о зоне ответственности и результате. Одна-две строки.</p>
+              <ul class="tag-list">
+                <li data-ru="Навык" data-en="Skill">Навык</li>
+                <li data-ru="Инструмент" data-en="Tool">Инструмент</li>
+                <li data-ru="Отрасль" data-en="Industry">Отрасль</li>
+              </ul>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <p class="timeline-period">[2019] — [2022]</p>
+            <div class="timeline-body">
+              <h3 data-ru="Должность — Компания / направление" data-en="Role — Company / industry">Должность — Компания / направление</h3>
+              <p data-ru="Коротко о зоне ответственности и результате. Одна-две строки." data-en="Short note on responsibility and outcome. One or two lines.">Коротко о зоне ответственности и результате. Одна-две строки.</p>
+              <ul class="tag-list">
+                <li data-ru="Навык" data-en="Skill">Навык</li>
+                <li data-ru="Инструмент" data-en="Tool">Инструмент</li>
+              </ul>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <p class="timeline-period">[2016] — [2019]</p>
+            <div class="timeline-body">
+              <h3 data-ru="Должность — Компания / направление" data-en="Role — Company / industry">Должность — Компания / направление</h3>
+              <p data-ru="Коротко о зоне ответственности и результате. Одна-две строки." data-en="Short note on responsibility and outcome. One or two lines.">Коротко о зоне ответственности и результате. Одна-две строки.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="expertise" aria-labelledby="expertise-title">
+      <div class="container">
+        <p class="section-kicker" data-ru="Компетенции" data-en="Expertise">Компетенции</p>
+        <h2 id="expertise-title" data-ru="Характеристика как профессионала" data-en="Professional strengths">Характеристика как профессионала</h2>
+        <div class="cards">
+          <article class="card">
+            <h3 data-ru="Бизнес и управление" data-en="Business and management">Бизнес и управление</h3>
+            <p data-ru="Коротко о вашем вкладе: процессы, команды, решения, результаты." data-en="Short note on your contribution: processes, teams, decisions, results.">Коротко о вашем вкладе: процессы, команды, решения, результаты.</p>
+            <ul class="tag-list">
+              <li data-ru="Стратегия" data-en="Strategy">Стратегия</li>
+              <li data-ru="Управление" data-en="Management">Управление</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3 data-ru="Информационные технологии" data-en="Information technology">Информационные технологии</h3>
+            <p data-ru="Коротко о технической экспертизе: архитектура, данные, автоматизация." data-en="Short note on technical expertise: architecture, data, automation.">Коротко о технической экспертизе: архитектура, данные, автоматизация.</p>
+            <ul class="tag-list">
+              <li data-ru="Автоматизация" data-en="Automation">Автоматизация</li>
+              <li data-ru="Данные" data-en="Data">Данные</li>
+              <li data-ru="Интеграции" data-en="Integrations">Интеграции</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3 data-ru="Творчество и продукт" data-en="Creativity and product">Творчество и продукт</h3>
+            <p data-ru="Коротко о продуктовом мышлении и нестандартных решениях." data-en="Short note on product thinking and unconventional solutions.">Коротко о продуктовом мышлении и нестандартных решениях.</p>
+            <ul class="tag-list">
+              <li data-ru="Идеи" data-en="Ideas">Идеи</li>
+              <li data-ru="Дизайн решений" data-en="Solution design">Дизайн решений</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3 data-ru="Коммуникации" data-en="Communications">Коммуникации</h3>
+            <p data-ru="Коротко о работе с людьми: переговоры, презентации, обучение." data-en="Short note on working with people: negotiations, presentations, training.">Коротко о работе с людьми: переговоры, презентации, обучение.</p>
+            <ul class="tag-list">
+              <li data-ru="Переговоры" data-en="Negotiations">Переговоры</li>
+              <li data-ru="Презентации" data-en="Presentations">Презентации</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="certificates" aria-labelledby="certificates-title">
+      <div class="container">
+        <p class="section-kicker" data-ru="Сертификаты" data-en="Certificates">Сертификаты</p>
+        <h2 id="certificates-title" data-ru="Подтверждённые квалификации" data-en="Verified qualifications">Подтверждённые квалификации</h2>
+        <p class="section-lead" data-ru="Положите файлы сертификатов в public/assets/certificates/ и укажите ссылки ниже." data-en="Put certificate files in public/assets/certificates/ and set the links below.">Положите файлы сертификатов в public/assets/certificates/ и укажите ссылки ниже.</p>
+        <div class="cards cards-cert">
+          <article class="card cert-card">
+            <p class="cert-meta">[Год] · [Организация]</p>
+            <h3 data-ru="Название сертификата" data-en="Certificate title">Название сертификата</h3>
+            <p data-ru="Коротко: чему посвящён и почему важен." data-en="Short note: what it covers and why it matters.">Коротко: чему посвящён и почему важен.</p>
+            <a class="card-link" href="assets/certificates/certificate-1.pdf" data-ru="Открыть сертификат" data-en="Open certificate">Открыть сертификат</a>
+          </article>
+          <article class="card cert-card">
+            <p class="cert-meta">[Год] · [Организация]</p>
+            <h3 data-ru="Название сертификата" data-en="Certificate title">Название сертификата</h3>
+            <p data-ru="Коротко: чему посвящён и почему важен." data-en="Short note: what it covers and why it matters.">Коротко: чему посвящён и почему важен.</p>
+            <a class="card-link" href="assets/certificates/certificate-2.pdf" data-ru="Открыть сертификат" data-en="Open certificate">Открыть сертификат</a>
+          </article>
+          <article class="card cert-card">
+            <p class="cert-meta">[Год] · [Организация]</p>
+            <h3 data-ru="Название сертификата" data-en="Certificate title">Название сертификата</h3>
+            <p data-ru="Коротко: чему посвящён и почему важен." data-en="Short note: what it covers and why it matters.">Коротко: чему посвящён и почему важен.</p>
+            <a class="card-link" href="assets/certificates/certificate-3.pdf" data-ru="Открыть сертификат" data-en="Open certificate">Открыть сертификат</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contacts" aria-labelledby="contacts-title">
+      <div class="container">
+        <p class="section-kicker" data-ru="Контакты" data-en="Contacts">Контакты</p>
+        <h2 id="contacts-title" data-ru="Свяжитесь со мной" data-en="Get in touch">Свяжитесь со мной</h2>
+        <div class="contact-grid">
+          <a class="contact-card contact-card-main" href="mailto:you@example.com">
+            <span class="contact-label" data-ru="Email" data-en="Email">Email</span>
+            <span class="contact-value">you@example.com</span>
+          </a>
+          <div class="contact-card">
+            <span class="contact-label" data-ru="Профили" data-en="Profiles">Профили</span>
+            <ul class="social-list">
+              <li><a href="https://t.me/username">Telegram</a></li>
+              <li><a href="https://www.linkedin.com/in/username">LinkedIn</a></li>
+              <li><a href="https://github.com/username">GitHub</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> <span data-ru="Имя Фамилия" data-en="Name Surname">Имя Фамилия</span></p>
+      <p class="footer-note" data-ru="Личная страница-презентация" data-en="Personal profile page">Личная страница-презентация</p>
+    </div>
+  </footer>
+</body>
+</html>

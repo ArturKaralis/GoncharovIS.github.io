@@ -1,23 +1,28 @@
 /* Токены дизайна. Меняйте цвета и шрифты здесь, не в main.css. */
 :root {
-  /* Цвета. Палитра: глубокий синий, акцентный синий, бирюзовый, тёплый акцент. */
+  /* Цвета. Палитра: тёмно-синий (основа), салатовый и оранжевый (акценты). */
   --color-bg: #f4f7fb;
   --color-surface: #ffffff;
-  --color-ink: #0f1b2d;
-  --color-muted: #55607a;
-  --color-border: #dbe3ef;
+  --color-ink: #10233b;
+  --color-muted: #4f5d75;
+  --color-border: #d9e2ef;
 
-  --color-primary: #12355b;
-  --color-primary-strong: #0b2545;
+  /* Тёмно-синий: текст, кнопки, фон акцентных блоков. */
+  --color-navy: #0b2a4a;
+  --color-navy-strong: #071c33;
+  --color-primary: var(--color-navy);
+  --color-primary-strong: var(--color-navy-strong);
   --color-on-primary: #ffffff;
 
-  --color-accent: #1f6feb;
-  --color-accent-soft: #e8f1ff;
-  --color-teal: #0f8f8a;
-  --color-teal-strong: #0b6f6a;
-  --color-teal-soft: #e3f6f4;
-  --color-warm: #c96a12;
-  --color-warm-soft: #fff3e2;
+  /* Оранжевый: ссылки, подписи разделов, акцентные линии. */
+  --color-orange: #f28c28;
+  --color-accent: #b45309;
+  --color-accent-soft: #fff1e2;
+
+  /* Салатовый: статус, галочки, подписи и акцентные заливки. */
+  --color-lime: #a8d92e;
+  --color-lime-strong: #4c6a0e;
+  --color-lime-soft: #f0f8da;
 
   /* Типографика */
   --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -27,7 +32,6 @@
   --text-lg: 1.125rem;
   --text-xl: 1.375rem;
   --text-2xl: 1.75rem;
-  --text-3xl: 2.25rem;
   --text-hero: clamp(2.25rem, 6vw, 3.75rem);
 
   /* Отступы */

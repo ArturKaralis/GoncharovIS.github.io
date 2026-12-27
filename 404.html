@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
   <title data-ru="–°—Ç—Ä–∞–Ω–∏—Ü–∞ –Ω–µ –Ω–∞–π–¥–µ–Ω–∞ ‚Äî 404" data-en="Page not found ‚Äî 404">–°—Ç—Ä–∞–Ω–∏—Ü–∞ –Ω–µ –Ω–∞–π–¥–µ–Ω–∞ ‚Äî 404</title>
-  <link rel="stylesheet" href="styles/tokens.css?v=4">
-  <link rel="stylesheet" href="styles/main.css?v=6">
-  <script src="scripts/main.js?v=4" defer></script>
+  <script src="scripts/theme-init.js?v=1"></script>
+  <link rel="stylesheet" href="styles/tokens.css?v=5">
+  <link rel="stylesheet" href="styles/main.css?v=7">
+  <script src="scripts/main.js?v=5" defer></script>
 </head>
 <body>
   <div class="error-page">
@@ -17,34 +18,17 @@
           <span class="brand-mark" aria-hidden="true">–ì–ò</span>
           <span class="brand-name" data-ru="–ì–æ–Ω—á–∞—Ä–æ–≤ –ò–ª—å—è" data-en="Ilya Goncharov">–ì–æ–Ω—á–∞—Ä–æ–≤ –ò–ª—å—è</span>
         </a>
-        <div class="lang-switch" role="group" aria-label="–Ø–∑—ã–∫ —Å–∞–π—Ç–∞ / Site language">
-          <button type="button" data-lang-btn="ru" aria-pressed="true">RU</button>
-          <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
-        </div>
-      </div>
-    </header>
-
-    <main class="error-main">
-      <div class="container">
-        <div class="error-hex" aria-hidden="true">404</div>
-        <p class="section-kicker" data-ru="–û—à–∏–±–∫–∞ 404" data-en="Error 404">–û—à–∏–±–∫–∞ 404</p>
-        <h1 data-ru="–°—Ç—Ä–∞–Ω–∏—Ü–∞ –Ω–µ –Ω–∞–π–¥–µ–Ω–∞" data-en="Page not found">–°—Ç—Ä–∞–Ω–∏—Ü–∞ –Ω–µ –Ω–∞–π–¥–µ–Ω–∞</h1>
-        <p class="error-lead" data-ru="–¢–∞–∫–æ–π —Å—Ç—Ä–∞–Ω–∏—Ü—ã –Ω–µ—Ç. –í–µ—Ä–Ω–∏—Ç–µ—Å—å –Ω–∞ –≥–ª–∞–≤–Ω—É—é –∏–ª–∏ –æ—Ç–∫—Ä–æ–π—Ç–µ –Ω—É–∂–Ω—ã–π —Ä–∞–∑–¥–µ–ª." data-en="This page does not exist. Go back to the main page or open the section you need.">–¢–∞–∫–æ–π —Å—Ç—Ä–∞–Ω–∏—Ü—ã –Ω–µ—Ç. –í–µ—Ä–Ω–∏—Ç–µ—Å—å –Ω–∞ –≥–ª–∞–≤–Ω—É—é –∏–ª–∏ –æ—Ç–∫—Ä–æ–π—Ç–µ –Ω—É–∂–Ω—ã–π —Ä–∞–∑–¥–µ–ª.</p>
-        <div class="error-actions">
-          <a class="btn btn-primary" href="./" data-ru="–ù–∞ –≥–ª–∞–≤–Ω—É—é" data-en="Go to main page">–ù–∞ –≥–ª–∞–≤–Ω—É—é</a>
-          <a class="btn btn-ghost" href="./#contacts" data-ru="–°–≤—è–∑–∞—Ç—å—Å—è" data-en="Get in touch">–°–≤—è–∑–∞—Ç—å—Å—è</a>
-        </div>
-        <nav class="error-nav" aria-label="–†–∞–∑–¥–µ–ª—ã —Å–∞–π—Ç–∞ / Site sections">
-          <ul>
-            <li><a href="./#about" data-ru="–û–±–æ –º–Ω–µ" data-en="About">–û–±–æ –º–Ω–µ</a></li>
-            <li><a href="./#experience" data-ru="–û–ø—ã—Ç" data-en="Experience">–û–ø—ã—Ç</a></li>
-            <li><a href="./#expertise" data-ru="–ö–æ–º–ø–µ—Ç–µ–Ω—Ü–∏–∏" data-en="Expertise">–ö–æ–º–ø–µ—Ç–µ–Ω—Ü–∏–∏</a></li>
-            <li><a href="./#certificates" data-ru="–°–µ—Ä—Ç–∏—Ñ–∏–∫–∞—Ç—ã" data-en="Certificates">–°–µ—Ä—Ç–∏—Ñ–∏–∫–∞—Ç—ã</a></li>
-            <li><a href="./#contacts" data-ru="–ö–æ–Ω—Ç–∞–∫—Ç—ã" data-en="Contacts">–ö–æ–Ω—Ç–∞–∫—Ç—ã</a></li>
-          </ul>
-        </nav>
-      </div>
-    </main>
-  </div>
-</body>
-</html>
+        <button class="theme-toggle" type="button" aria-pressed="false">
+          <svg class="icon-moon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/ì#“#í„sÇ"Û„∆∆ñÊRÉ“#"ì“#""É#“#2"ì#“#""Û„∆∆ñÊRÉ“##"ì“#""É#“##2"ì#“#""Û„∆∆ñÊRÉ“#B„#""ì“#í„sÇ"É#“#R„cB"ì#“#Ç„3b"Û„∆∆ñÊRÉ“#Ç„3b"ì“#R„cB"É#“#í„sÇ"ì#“#B„#""Û„¬˜7fs‡¢«7‚6∆73“'fó7V∆«í÷ÜñFFV‚"FF◊'S“-
+-Õ›Ú-]Õ"FF÷V„“$F&≤FÜV÷R#Ì
+-Õ›Ú-]Õ¬˜7„‡¢¬ˆ'WGFˆ„‡¢∆Fób6∆73“&∆Êr◊7vóF6Ç"&ˆ∆S“&w&˜W"&ñ÷∆&V√“-
+˝}Ω¢ù-Ú6óFR∆ÊwVvR#‡¢∆'WGFˆ‚GóS“&'WGFˆ‚"FF÷∆Êr÷'F„“''R"&ñ◊&W76VC“'G'VR#Â%S¬ˆ'WGFˆ„‡¢∆'WGFˆ‚GóS“&'WGFˆ‚"FF÷∆Êr÷'F„“&V‚"&ñ◊&W76VC“&f«6R#‰T„¬ˆ'WGFˆ„‡¢¬ˆFóc‡¢¬ˆFóc‡¢¬ˆÜVFW#‡†¢∆÷ñ‚6∆73“&W'&˜"÷÷ñ‚#‡¢∆Fób6∆73“&6ˆÁFñÊW"#‡¢∆Fób6∆73“&W'&˜"÷ÜWÇ"&ñ÷ÜñFFV„“'G'VR#„CC¬ˆFóc‡¢«6∆73“'6V7Fñˆ‚÷∂ñ6∂W""FF◊'S“-	Ìçç≠CB"FF÷V„“$W'&˜"CB#Ì	Ìçç≠CC¬˜‡¢∆ÉFF◊'S“-
+-›çm›R›ùM]›"FF÷V„“%vRÊ˜Bf˜VÊB#Ì
+-›çm›R›ùM]›¬ˆÉ‡¢«6∆73“&W'&˜"÷∆VB"FF◊'S“-
+-≠Ìí-›çm≤›]"‚	-]›ç-]¬›=Ω-›=‚çΩÇÌ-≠Ìù-R›=m›Ωí}M]≤‚"FF÷V„“%FÜó2vRFˆW2Ê˜BWÜó7B‚vÚ&6≤FÚFÜR÷ñ‚vR˜"˜V‚FÜR6V7Fñˆ‚ñ˜RÊVVB‚#Ì
+-≠Ìí-›çm≤›]"‚	-]›ç-]¬›=Ω-›=‚çΩÇÌ-≠Ìù-R›=m›Ωí}M]≤„¬˜‡¢∆Fób6∆73“&W'&˜"÷7FñˆÁ2#‡¢∆6∆73“&'F‚'F‚◊&ñ÷'í"á&Vc“"‚Ú"FF◊'S“-	›=Ω-›=‚"FF÷V„“$vÚFÚ÷ñ‚vR#Ì	›=Ω-›=„¬ˆ‡¢∆6∆73“&'F‚'F‚÷vÜ˜7B"á&Vc“"‚Ú66ˆÁF7G2"FF◊'S“-
+-˝}-ÕÚ"FF÷V„“$vWBñ‚F˜V6Ç#Ì
+-˝}-ÕÛ¬ˆ‡¢¬ˆFóc‡¢∆Êb6∆73“&W'&˜"÷Êb"&ñ÷∆&V√“-
+}M]Ω≤ù-Ú6óFR6V7FñˆÁ2#‡¢«V√‡¢∆∆ì„∆á&Vc“"‚Ú6&˜WB"FF◊'S“-	Ì‚Õ›R"FF÷V„“$&˜WB#Ì	Ì‚Õ›S¬ˆ„¬ˆ∆ì‡¢∆∆ì„∆á&Vc“"‚Ú6WáW&ñVÊ6R"FF◊'S“-	Ì˝Ω""FF÷V„“$WáW&ñVÊ6R#Ì	Ì˝Ω#¬ˆ„¬ˆ∆ì‡¢∆∆ì„∆á&Vc“"‚Ú6WáW'Fó6R"FF◊'S“-	≠ÌÕ˝]-]›mçÇ"FF÷V„“$WáW'Fó6R#Ì	≠ÌÕ˝]-]›mçÉ¬ˆ„¬ˆ∆ì‡¢∆∆ì„∆á&Vc“"‚Ú66W'Fñfñ6FW2"FF◊'S“-
+]-çMç≠-≤"FF÷V„“$6W'Fñfñ6FW2#Ì
+]-çMç≠-≥¬ˆ„¬ˆ∆ì‡¢∆∆ì„∆á&Vc“"‚Ú66ˆÁF7G2"FF◊'S“-	≠Ì›-≠-≤"FF÷V„“$6ˆÁF7G2#Ì	≠Ì›-≠-≥¬ˆ„¬ˆ∆ì‡¢¬˜V√‡¢¬ˆÊc‡¢¬ˆFóc‡¢¬ˆ÷ñ„‡¢¬ˆFóc‡£¬ˆ&ˆGì‡£¬ˆáF÷√‡†

@@ -4,18 +4,47 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
-  <title>Страница не найдена — 404</title>
-  <link rel="stylesheet" href="styles/tokens.css">
-  <link rel="stylesheet" href="styles/main.css">
+  <title data-ru="Страница не найдена — 404" data-en="Page not found — 404">Страница не найдена — 404</title>
+  <link rel="stylesheet" href="styles/tokens.css?v=4">
+  <link rel="stylesheet" href="styles/main.css?v=6">
+  <script src="scripts/main.js?v=4" defer></script>
 </head>
 <body>
-  <main class="section" style="min-height: 70vh; display: grid; place-items: center; text-align: center;">
-    <div class="container">
-      <p class="section-kicker">404</p>
-      <h1>Страница не найдена / Page not found</h1>
-      <p>Такой страницы нет. Вернитесь на главную.</p>
-      <p><a class="btn btn-primary" href="./">На главную / Home</a></p>
-    </div>
-  </main>
+  <div class="error-page">
+    <header class="error-header">
+      <div class="container error-header-inner">
+        <a class="brand" href="./">
+          <span class="brand-mark" aria-hidden="true">ГИ</span>
+          <span class="brand-name" data-ru="Гончаров Илья" data-en="Ilya Goncharov">Гончаров Илья</span>
+        </a>
+        <div class="lang-switch" role="group" aria-label="Язык сайта / Site language">
+          <button type="button" data-lang-btn="ru" aria-pressed="true">RU</button>
+          <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="error-main">
+      <div class="container">
+        <div class="error-hex" aria-hidden="true">404</div>
+        <p class="section-kicker" data-ru="Ошибка 404" data-en="Error 404">Ошибка 404</p>
+        <h1 data-ru="Страница не найдена" data-en="Page not found">Страница не найдена</h1>
+        <p class="error-lead" data-ru="Такой страницы нет. Вернитесь на главную или откройте нужный раздел." data-en="This page does not exist. Go back to the main page or open the section you need.">Такой страницы нет. Вернитесь на главную или откройте нужный раздел.</p>
+        <div class="error-actions">
+          <a class="btn btn-primary" href="./" data-ru="На главную" data-en="Go to main page">На главную</a>
+          <a class="btn btn-ghost" href="./#contacts" data-ru="Связаться" data-en="Get in touch">Связаться</a>
+        </div>
+        <nav class="error-nav" aria-label="Разделы сайта / Site sections">
+          <ul>
+            <li><a href="./#about" data-ru="Обо мне" data-en="About">Обо мне</a></li>
+            <li><a href="./#experience" data-ru="Опыт" data-en="Experience">Опыт</a></li>
+            <li><a href="./#expertise" data-ru="Компетенции" data-en="Expertise">Компетенции</a></li>
+            <li><a href="./#certificates" data-ru="Сертификаты" data-en="Certificates">Сертификаты</a></li>
+            <li><a href="./#contacts" data-ru="Контакты" data-en="Contacts">Контакты</a></li>
+          </ul>
+        </nav>
+      </div>
+    </main>
+  </div>
 </body>
 </html>

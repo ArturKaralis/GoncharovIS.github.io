@@ -809,7 +809,24 @@ p {
 }
 
 .cards-cert {
-  grid-template-columns: repeat(auto-fill, minmax(280px, 380px));
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.cert-head {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.cert-head > div {
+  min-width: 0;
+}
+
+.cert-badge {
+  width: 64px;
+  height: 64px;
+  flex: 0 0 64px;
+  border-radius: var(--radius-sm);
 }
 
 .cert-meta {

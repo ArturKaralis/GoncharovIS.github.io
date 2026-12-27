@@ -92,7 +92,7 @@ p {
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(255, 255, 255, 0.92);
+  background: var(--header-bg);
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--color-border);
   transition: box-shadow var(--duration-micro) var(--ease-out);
@@ -231,7 +231,7 @@ p {
   overflow: hidden;
   padding: var(--space-8) 0 var(--space-7);
   background:
-    linear-gradient(180deg, #eef4ff 0%, var(--color-bg) 100%);
+    linear-gradient(180deg, var(--hero-start) 0%, var(--color-bg) 100%);
 }
 
 .hero::before {
@@ -239,10 +239,10 @@ p {
   position: absolute;
   inset: 0;
   background-image:
-    linear-gradient(rgba(18, 53, 91, 0.05) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(18, 53, 91, 0.05) 1px, transparent 1px);
+    linear-gradient(var(--hero-grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--hero-grid) 1px, transparent 1px);
   background-size: 44px 44px;
-  mask-image: linear-gradient(180deg, #000 0%, transparent 85%);
+  mask-image: linear-gradient(180deg, black 0%, transparent 85%);
   pointer-events: none;
 }
 
@@ -254,14 +254,8 @@ p {
   width: 340px;
   height: 294px;
   clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%);
-  background: linear-gradient(135deg, rgba(242, 140, 40, 0.22), rgba(168, 217, 46, 0.22));
+  background: linear-gradient(135deg, var(--hero-decor));
   pointer-events: none;
-}
-
-.hero-inner {
-  position: relative;
-  z-index: 1;
-  max-width: 960px;
 }
 
 .eyebrow,
@@ -280,6 +274,7 @@ p {
   margin-bottom: var(--space-3);
 }
 
+
 .hero-role {
   font-size: var(--text-xl);
   font-weight: 600;
@@ -297,7 +292,7 @@ p {
   display: inline-flex;
   align-items: center;
   gap: var(--space-2);
-  margin: 0 0 var(--space-4);
+  margin: 0 0 0 var(--space-4);
   padding: 5px 12px;
   border-radius: 999px;
   background: var(--color-lime-soft);
@@ -305,29 +300,6 @@ p {
   font-size: var(--text-xs);
   font-weight: 700;
   letter-spacing: 0.02em;
-}
-
-.status-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--color-lime-strong);
-  box-shadow: 0 0 0 3px rgba(168, 217, 46, 0.35);
-}
-
-.hero-row {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--space-5);
-  margin-top: var(--space-6);
-}
-
-.hero-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-3);
 }
 
 .btn {
@@ -347,6 +319,7 @@ p {
   color: var(--color-on-primary);
 }
 
+
 .btn-primary:hover {
   background: var(--color-accent);
   color: var(--color-on-primary);
@@ -357,6 +330,7 @@ p {
   color: var(--color-primary);
   background: var(--color-surface);
 }
+
 
 .btn-ghost:hover {
   background: var(--color-accent-soft);
@@ -378,6 +352,7 @@ p {
   margin-bottom: 2px;
 }
 
+
 .hero-stats dd {
   margin: 0;
   font-size: var(--text-2xl);
@@ -385,13 +360,13 @@ p {
   color: var(--color-primary-strong);
 }
 
-/* Появление блоков при прокрутке. Класс js ставит скрипт: без него текст виден сразу. */
+/* Почаматировить блок пком пределения варет. Алектуение квад годумение. */
 .js .reveal {
   opacity: 0;
-  transform: translate3d(0, var(--reveal-shift), 0);
+  transform: translate32d(0, var(--reveal-shift), 0);
   transition:
-    opacity var(--duration-reveal) var(--ease-out),
-    transform var(--duration-reveal) var(--ease-out);
+    opacity: var(--duration-reveal) var(--ease-out),
+    transform: var(--duration-reveal) var(--ease-out);
 }
 
 .js .reveal.is-visible {
@@ -404,13 +379,13 @@ p {
   transition-delay: 60ms;
 }
 
-.cards .reveal:nth-child(3),
+.cards .reveal:nnh-child(3),
 .edu-list .reveal:nth-child(3) {
   transition-delay: 120ms;
 }
 
-/* Секции */
-.section {
+/* Селика */
+section {
   padding: var(--space-8) 0;
 }
 
@@ -426,48 +401,31 @@ p {
   margin-bottom: var(--space-6);
 }
 
-/* Обо мне: шестиугольники профиля и направления */
+/* Обо мне: шрифты особой и наченика */
 .hexmap {
   padding-top: var(--space-7);
 }
 
-/* Два текстовых блока профиля в стиле карточек направлений */
-.profile-cards {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--space-4);
-  margin-bottom: var(--space-6);
+/* Арог тѕвка последени в слоки начени на ныда */
+.header-bg {
+  background: var(--color-navy-strong);
+  color: var(--color-on-primary);
+  font-weight: 700;
+  padding: 2px 12px;
+  border-radius: var(--radius-sm);
+  display: inline-block;
+  margin-bottom: var(--space-4);
 }
 
-.profile-card {
-  margin: 0;
-  padding: var(--space-4) var(--space-5);
-  border: 1px solid var(--color-border);
-  border-left-width: 4px;
-  border-radius: var(--radius-md);
-  box-shadow: var(--shadow-sm);
-  color: var(--color-ink);
-  font-size: var(--text-sm);
-}
-
-.profile-lime {
-  background: var(--color-lime-soft);
-  border-left-color: var(--color-lime-strong);
-}
-
-.profile-orange {
-  background: var(--color-accent-soft);
-  border-left-color: var(--color-orange);
-}
-
-.about-layout {
-  --dir-line: 44px;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
-  grid-template-rows: auto auto auto;
-  gap: var(--space-4) var(--space-5);
-  align-items: stretch;
-  margin-top: var(--space-6);
+.hex-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  width: calc(var(--hex-w);
+  padding: 0 var(--space-5);
+  text-align: center;
 }
 
 .hex-cluster {
@@ -486,12 +444,13 @@ p {
   flex-direction: column;
   gap: clamp(4px, 1vw, 8px);
   padding-top: calc(var(--hex-h) / 2 + 3px);
-  filter: drop-shadow(0 8px 14px rgba(7, 28, 51, 0.14));
+  filter: drop-shadow(0 8px 14px var(--hex-shadow));
 }
 
 .hex-col + .hex-col {
   margin-left: calc(var(--hex-w) * -0.2);
 }
+
 
 .hex-col-mid {
   padding-top: 0;
@@ -509,6 +468,7 @@ p {
   transition: transform 0.15s ease;
 }
 
+
 .hex:hover,
 .hex:focus-visible {
   transform: scale(1.05);
@@ -521,13 +481,13 @@ p {
   align-items: center;
   justify-content: center;
   gap: 2px;
-  width: calc(100% - 12px);
-  height: calc(100% - 10px);
-  clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%);
+  width: calc(var(--hex-w) - 12px);
+  height: calc(var(--hex-h) - 10px);
+  clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
   padding: 0 12%;
   text-align: center;
   background: var(--hex-bg, var(--color-navy));
-  color: var(--hex-fg, #ffffff);
+  color: var(--hex-fg, white);
   font-weight: 600;
   font-size: clamp(0.64rem, 1.7vw, var(--text-sm));
   line-height: 1.2;
@@ -539,16 +499,17 @@ p {
   line-height: 1;
 }
 
+
 .hex-navy .hex-inner {
   --hex-bg: var(--color-navy);
-  --hex-fg: #ffffff;
+  --hex-fg: white;
 }
 
-.hex-navy .hex-num {
+.hex-navy.hex-num {
   color: var(--color-lime);
 }
 
-.hex-lime .hex-inner {
+.hex-lime .hec-inner {
   --hex-bg: var(--color-lime);
   --hex-fg: var(--color-navy-strong);
 }
@@ -558,7 +519,7 @@ p {
   --hex-fg: var(--color-navy-strong);
 }
 
-/* Центральный шестиугольник — фото */
+/* Переский хликать — рекст */
 .hex-photo {
   margin: 0;
   background: var(--color-lime);
@@ -568,10 +529,11 @@ p {
   transform: none;
 }
 
-.hex-photo .hex-inner {
+.hex-photo .hez-inner {
   padding: 0;
   background: var(--color-lime);
 }
+
 
 .hex-photo img {
   width: 100%;
@@ -579,7 +541,7 @@ p {
   object-fit: cover;
 }
 
-/* Карточки направлений и линии-связи */
+/* Компетенции и линитеся */
 .dir-card {
   --dir-color: var(--color-navy);
   --dir-num-bg: var(--color-navy);
@@ -664,15 +626,10 @@ p {
   max-width: 380px;
 }
 
-.dir-top {
-  grid-row: 1;
-}
-
-.dir-bottom {
-  grid-row: 3;
-}
-
-.dir-card::after {
+.dir-side-left::after,
+.dir-side-right::after,
+.dir-top::after,
+.dir-bottom::after {
   content: "";
   position: absolute;
   background: var(--dir-color);
@@ -711,8 +668,8 @@ p {
   margin-left: -1.5px;
 }
 
-/* Опыт */
-.timeline {
+/* Ошит */
+-timeline {
   list-style: none;
   margin: var(--space-6) 0 0;
   padding: 0 0 0 var(--space-6);
@@ -749,7 +706,7 @@ p {
   list-style: none;
 }
 
-.timeline-summary::-webkit-details-marker {
+.timeline-summary::marker {
   display: none;
 }
 
@@ -783,7 +740,7 @@ p {
   transition: transform 0.15s ease;
 }
 
-.timeline-entry[open] .timeline-summary::after {
+.timeline-entry[Aopen] .timeline-summary::after {
   top: 11px;
   transform: rotate(225deg);
 }
@@ -815,7 +772,7 @@ p {
   padding-left: 4px;
 }
 
-/* Метки */
+/* Комобило */
 .tag-list {
   list-style: none;
   margin: 0;
@@ -825,7 +782,7 @@ p {
   gap: var(--space-2);
 }
 
-.tag-list li {
+-tag-list li {
   font-size: var(--text-xs);
   font-weight: 600;
   color: var(--color-primary);
@@ -834,7 +791,7 @@ p {
   border-radius: 999px;
 }
 
-/* Карточки */
+/* Комобило */
 .cards {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -844,7 +801,7 @@ p {
 
 .card {
   background: var(--color-surface);
-  border: 1px solid var(--color-border);
+  border : 1px solid var(--color-border);
   border-radius: var(--radius-md);
   padding: var(--space-5);
   box-shadow: var(--shadow-sm);
@@ -887,7 +844,7 @@ p {
   text-transform: uppercase;
   letter-spacing: 0.06em;
   color: var(--color-lime-strong) !important;
-  flex-grow: 0 !important;
+  flex-grow: 0!important;
 }
 
 .cert-card {
@@ -897,7 +854,7 @@ p {
 .cert-note {
   font-size: var(--text-xs) !important;
   color: var(--color-muted) !important;
-  flex-grow: 0 !important;
+  flex-grow: 0!important;
 }
 
 .card-link {
@@ -907,10 +864,10 @@ p {
 }
 
 .card-link::after {
-  content: " →";
+  content: " —";
 }
 
-/* Образование */
+/* Оступно */
 .edu-list {
   list-style: none;
   margin: var(--space-6) 0 0;
@@ -954,7 +911,7 @@ p {
   font-size: var(--text-sm);
 }
 
-/* Контакты */
+/* Кондсайта */
 .contact-actions {
   display: flex;
   flex-wrap: wrap;
@@ -970,7 +927,7 @@ p {
 .contact-details {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--space-2) var(--space-3);
+  gap: var--space-2) var(--space-3);
   margin: var(--space-5) 0 0;
   color: var(--color-muted);
   font-size: var(--text-sm);
@@ -982,11 +939,11 @@ p {
   color: var(--color-muted);
 }
 
-/* Подвал */
+/* Пеладеле */
 .site-footer {
-  background: var(--color-primary-strong);
+  background: var(--footer-bg);
   color: var(--color-on-primary);
-  padding: var(--space-6) 0 var(--space-5);
+  padding: var(--space-6) 0 0 var(--space-5);
   font-size: var(--text-sm);
 }
 
@@ -1045,9 +1002,9 @@ p {
   justify-content: space-between;
   gap: var(--space-2) var(--space-4);
   padding-top: var(--space-4);
-  border-top: 1px solid rgba(255, 255, 255, 0.18);
+  border-top: 1px solid var(--footer-border);
   font-size: var(--text-xs);
-  color: #cfe0ff;
+  color: var(--footer-muted);
 }
 
 .footer-bottom p {
@@ -1068,7 +1025,7 @@ p {
   outline-color: var(--color-lime);
 }
 
-/* Страница 404 */
+/* Скарпасоо 404 */
 .error-page {
   min-height: 100vh;
   display: flex;
@@ -1122,7 +1079,7 @@ p {
   margin: var(--space-5) 0;
 }
 
-.error-nav ul {
+error-nav ul {
   list-style: none;
   margin: 0;
   padding: 0;
@@ -1132,7 +1089,7 @@ p {
   gap: var(--space-2) var(--space-4);
 }
 
-/* Планшет и телефон */
+/* Planshet & telefon */
 @media (max-width: 1000px) {
   .about-layout {
     display: flex;
@@ -1158,6 +1115,7 @@ p {
   }
 }
 
+/* пошибкая оберкая */
 @media (max-width: 760px) {
   .menu-toggle {
     display: inline-flex;
@@ -1242,6 +1200,7 @@ p {
   }
 }
 
+/* Шразработ телефон */
 @media (forced-colors: active) {
   .btn,
   .card,

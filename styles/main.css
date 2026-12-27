@@ -95,6 +95,29 @@ p {
   background: rgba(255, 255, 255, 0.92);
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--color-border);
+  transition: box-shadow var(--duration-micro) var(--ease-out);
+}
+
+.site-header.is-scrolled {
+  box-shadow: var(--shadow-sm);
+}
+
+.scroll-progress {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 3px;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.scroll-progress span {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, var(--color-orange), var(--color-lime));
+  transform: scaleX(0);
+  transform-origin: left center;
 }
 
 .header-inner {
@@ -157,6 +180,11 @@ p {
 
 .site-nav a:hover {
   color: var(--color-accent);
+}
+
+.site-nav a[aria-current="true"] {
+  color: var(--color-primary-strong);
+  box-shadow: inset 0 -2px 0 var(--color-orange);
 }
 
 .lang-switch {
@@ -355,6 +383,31 @@ p {
   font-size: var(--text-2xl);
   font-weight: 700;
   color: var(--color-primary-strong);
+}
+
+/* Появление блоков при прокрутке. Класс js ставит скрипт: без него текст виден сразу. */
+.js .reveal {
+  opacity: 0;
+  transform: translate3d(0, var(--reveal-shift), 0);
+  transition:
+    opacity var(--duration-reveal) var(--ease-out),
+    transform var(--duration-reveal) var(--ease-out);
+}
+
+.js .reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+.cards .reveal:nth-child(2),
+.edu-list .reveal:nth-child(2),
+.contact-grid .reveal:nth-child(2) {
+  transition-delay: 60ms;
+}
+
+.cards .reveal:nth-child(3),
+.edu-list .reveal:nth-child(3) {
+  transition-delay: 120ms;
 }
 
 /* Секции */
@@ -1088,6 +1141,15 @@ p {
   *::after {
     transition-duration: 0.01ms !important;
   }
+
+  .js .reveal {
+    opacity: 1;
+    transform: none;
+  }
+
+  .scroll-progress {
+    display: none;
+  }
 }
 
 @media (forced-colors: active) {
@@ -1101,6 +1163,7 @@ p {
 
 @media print {
   .site-header,
+  .scroll-progress,
   .hero::before,
   .hero::after,
   .menu-toggle,
@@ -1110,6 +1173,11 @@ p {
 
   body {
     background: #fff;
+  }
+
+  .js .reveal {
+    opacity: 1;
+    transform: none;
   }
 
   .section {

@@ -53,4 +53,10 @@
   /* Каркас */
   --container: 1120px;
   --header-height: 68px;
+
+  /* Движение */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --duration-micro: 180ms;
+  --duration-reveal: 600ms;
+  --reveal-shift: 14px;
 }

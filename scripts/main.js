@@ -158,6 +158,22 @@
     updateScroll();
   }
 
+  // Переключение темы
+  var themeToggle = document.querySelector('.theme-toggle');
+  if (themeToggle) {
+    themeToggle.setAttribute('aria-pressed', String(document.documentElement.dataset.theme === 'dark'));
+    themeToggle.addEventListener('click', function () {
+      var next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+      document.documentElement.dataset.theme = next;
+      themeToggle.setAttribute('aria-pressed', String(next === 'dark'));
+      try {
+        localStorage.setItem('site-theme', next);
+      } catch (error) {
+        // Хранилище недоступно: тема не запомнится.
+      }
+    });
+  }
+
   // Год в подвале
   var yearEl = document.getElementById('year');
   if (yearEl) {

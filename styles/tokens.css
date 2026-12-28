@@ -32,6 +32,7 @@
   --footer-bg: var(--color-navy-strong);
   --footer-border: rgba(255, 255, 255, 0.18);
   --footer-muted: #cfe0ff;
+  --footer-ink: #ffffff;
   --hex-shadow: rgba(7, 28, 51, 0.14);
   --focus-ring: var(--color-accent);
   --status-glow: rgba(168, 217, 46, 0.35);
@@ -96,6 +97,7 @@
   --footer-bg: #12253d;
   --footer-border: #27405f;
   --footer-muted: #a9b8cc;
+  --footer-ink: #e8eef7;
   --hex-shadow: rgba(0, 0, 0, 0.45);
   --focus-ring: var(--color-accent);
 

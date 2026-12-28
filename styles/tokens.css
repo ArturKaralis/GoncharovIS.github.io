@@ -1,47 +1,104 @@
+/* Токены дизайна. Меняйте цвета и шрифты здесь, не в main.css. */
 :root {
-  --bg: #ffffff;
-  --bg-soft: #f7f8fa;
-  --bg-elev: #ffffff;
-  --fg: #1a1a1a;
-  --fg-muted: #555555;
-  --fg-subtle: #888888;
-  --border: #e5e7eb;
-  --accent: #2563eb;
-  --accent-soft: #dbeafe;
-  --success: #16a34a;
-  --warn: #d97706;
-  --error: #dc2626;
-  --shadow-sm: 0 1px 2px rgba(0,0,0,0.05);
-  --shadow-md: 0 4px 12px rgba(0,0,0,0.08);
-  --radius-sm: 6px;
-  --radius-md: 10px;
-  --radius-lg: 16px;
-  --space-1: 4px;
-  --space-2: 8px;
-  --space-3: 12px;
-  --space-4: 16px;
-  --space-5: 24px;
-  --space-6: 32px;
-  --space-7: 48px;
-  --space-8: 64px;
-  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, monospace;
-  --transition: 150ms ease;
+  /* Цвета. Палитра: тёмно-синий (основа), салатовый и оранжевый (акценты). */
+  --color-bg: #f4f7fb;
+  --color-surface: #ffffff;
+  --color-ink: #10233b;
+  --color-muted: #4f5d75;
+  --color-border: #d9e2ef;
+
+  /* Тёмно-синий: текст, кнопки, фон акцентных блоков. */
+  --color-navy: #0b2a4a;
+  --color-navy-strong: #071c33;
+  --color-primary: var(--color-navy);
+  --color-primary-strong: var(--color-navy-strong);
+  --color-on-primary: #ffffff;
+
+  /* Оранжевый: ссылки, подписи разделов, акцентные линии. */
+  --color-orange: #f28c28;
+  --color-accent: #b45309;
+  --color-accent-soft: #fff1e2;
+
+  /* Салатовый: статус, галочки, подписи и акцентные заливки. */
+  --color-lime: #a8d92e;
+  --color-lime-strong: #4c6a0e;
+  --color-lime-soft: #f0f8da;
+
+  /* Токены темы (светлая по умолчанию) */
+  --header-bg: rgba(255, 255, 255, 0.92);
+  --hero-start: #eef4ff;
+  --hero-grid: rgba(18, 53, 91, 0.05);
+  --hero-decor: rgba(242, 140, 40, 0.22), rgba(168, 217, 46, 0.22);
+  --footer-bg: var(--color-navy-strong);
+  --footer-border: rgba(255, 255, 255, 0.18);
+  --footer-muted: #cfe0ff;
+  --hex-shadow: rgba(7, 28, 51, 0.14);
+  --focus-ring: var(--color-accent);
+  --status-glow: rgba(168, 217, 46, 0.35);
+
+  /* Типографика */
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: 1.75rem;
+  --text-hero: clamp(2.25rem, 6vw, 3.75rem);
+
+  /* Отступы */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4.5rem;
+
+  /* Радиусы и тени */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --shadow-sm: 0 1px 2px rgba(15, 27, 45, 0.06);
+  --shadow-md: 0 10px 30px rgba(15, 27, 45, 0.08);
+
+  /* Каркас */
+  --container: 1120px;
+  --header-height: 68px;
+
+  /* Движение */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --duration-micro: 180ms;
+  --duration-reveal: 600ms;
+  --reveal-shift: 14px;
 }
 
-[data-theme="dark"] {
-  --bg: #0f1115;
-  --bg-soft: #161922;
-  --bg-elev: #1c2030;
-  --fg: #e6e8ec;
-  --fg-muted: #a0a4ae;
-  --fg-subtle: #6b7080;
-  --border: #2a2f3a;
-  --accent: #60a5fa;
-  --accent-soft: #1e3a5f;
-  --success: #4ade80;
-  --warn: #fbbf24;
-  --error: #f87171;
-  --shadow-sm: 0 1px 2px rgba(0,0,0,0.3);
-  --shadow-md: 0 4px 12px rgba(0,0,0,0.4);
+:root[data-theme="dark"] {
+  --color-bg: #0a1626;
+  --color-surface: #12253d;
+  --color-ink: #e8eef7;
+  --color-muted: #a9b8cc;
+  --color-border: #27405f;
+
+  --color-primary: #a8d92e;
+  --color-primary-strong: #e8eef7;
+  --color-on-primary: #071c33;
+
+  --color-accent: #ffb35c;
+  --color-accent-soft: #2b2117;
+
+  --color-lime-strong: #c6e86a;
+  --color-lime-soft: #1b2b13;
+
+  --header-bg: rgba(10, 22, 38, 0.9);
+  --hero-start: #0d1d33;
+  --hero-grid: rgba(200, 220, 255, 0.06);
+  --footer-bg: #12253d;
+  --footer-border: #27405f;
+  --footer-muted: #a9b8cc;
+  --hex-shadow: rgba(0, 0, 0, 0.45);
+  --focus-ring: var(--color-accent);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.45);
 }

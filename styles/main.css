@@ -985,7 +985,7 @@ p {
 /* Подвал */
 .site-footer {
   background: var(--footer-bg);
-  color: var(--color-on-primary);
+  color: var(--footer-ink);
   padding: var(--space-6) 0 var(--space-5);
   font-size: var(--text-sm);
 }
@@ -1028,7 +1028,7 @@ p {
 }
 
 .footer-nav a {
-  color: var(--color-on-primary);
+  color: var(--footer-ink);
   text-decoration: none;
   font-weight: 600;
 }
